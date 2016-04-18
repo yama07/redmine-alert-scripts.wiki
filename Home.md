@@ -29,3 +29,24 @@ $(function(){
   };
 });
 ```
+
+```js
+// #LINE から始まるカスタムフィールドを罫線として表示
+$(function(){
+  var setLineElem = function() {
+    $("table tr th:contains('#LINE')").each(function(i, elem){
+      console.log(i + ': ' + $(elem).text());
+      var line_class = $(elem).attr('class');
+      $('.' + line_class).html('<hr style="width: 80%;"/>');
+    });
+  };
+
+  setLineElem();
+
+  var _replaceIssueFormWith = replaceIssueFormWith;
+  replaceIssueFormWith = function(html){
+    _replaceIssueFormWith(html);
+    setLineElem();
+  };
+});
+```
