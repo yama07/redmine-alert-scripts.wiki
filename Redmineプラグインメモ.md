@@ -1,3 +1,9 @@
+Environment:
+  Redmine version                2.5.0.stable
+  Ruby version                   1.9.3-p484 (2013-11-22) [x86_64-linux]
+  Rails version                  3.2.17
+  Environment                    production
+  Database adapter               Mysql2
 ```rb
 module IssuesExportHelper
   def add_journals(csv)
